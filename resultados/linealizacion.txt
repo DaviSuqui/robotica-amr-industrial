@@ -1,0 +1,38 @@
+
+ANALISIS DEL MODELO CINEMATICO
+TURTLEBOT3 BURGER
+
+Radio de rueda: 0.033 m
+Separacion entre ruedas: 0.16 m
+
+Punto de equilibrio:
+x = 0.0
+y = 0.0
+theta = 0.0
+
+Entradas de equilibrio:
+v = 0.0
+omega = 0.0
+
+Matriz A:
+[[ 0.  0. -0.]
+ [ 0.  0.  0.]
+ [ 0.  0.  0.]]
+
+Matriz B:
+[[1. 0.]
+ [0. 0.]
+ [0. 1.]]
+
+Matriz de controlabilidad:
+[[1. 0. 0. 0. 0. 0.]
+ [0. 0. 0. 0. 0. 0.]
+ [0. 1. 0. 0. 0. 0.]]
+
+Valores propios de A:
+[0. 0. 0.]
+
+Orden del sistema: 3
+Rango de controlabilidad: 2
+
+El sistema linealizado no es completamente controlable.
